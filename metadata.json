@@ -1,0 +1,7 @@
+{
+  "name": "Facial Restoration Pro",
+  "description": "A high-fidelity facial image analyzer and restorer that preserves identity while removing damage and noise.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
